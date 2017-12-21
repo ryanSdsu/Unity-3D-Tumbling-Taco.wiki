@@ -1,5 +1,3 @@
-Welcome to the 3DTumblingTaco wiki!
-
 Game Controls (PC)
 
 Left Arrow => Move Left
